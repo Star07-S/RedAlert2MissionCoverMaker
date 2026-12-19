@@ -1,0 +1,602 @@
+{
+  "allied_all_aegis": {
+    "name": "神盾巡洋舰",
+    "file": "all_aegis.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_aircar": {
+    "name": "航空母舰",
+    "file": "all_aircar.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_amptrn": {
+    "name": "两栖运输船",
+    "file": "all_amptrn.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_batfrt": {
+    "name": "战斗要塞",
+    "file": "all_batfrt.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_blkeag": {
+    "name": "黑鹰战机",
+    "file": "all_blkeag.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_chleg": {
+    "name": "超时空军团兵",
+    "file": "all_chleg.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_chrons": {
+    "name": "超时空传送仪",
+    "file": "all_chrons.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_cmin": {
+    "name": "超时空采矿车",
+    "file": "all_cmin.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_destry": {
+    "name": "驱逐舰",
+    "file": "all_destry.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_dolph": {
+    "name": "海豚",
+    "file": "all_dolph.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_eng": {
+    "name": "工程师",
+    "file": "all_eng.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_gcan": {
+    "name": "巨炮",
+    "file": "all_gcan.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_GGI": {
+    "name": "重装大兵",
+    "file": "all_GGI.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_GI": {
+    "name": "美国大兵",
+    "file": "all_GI.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_gtnk": {
+    "name": "灰熊坦克",
+    "file": "all_gtnk.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_harier": {
+    "name": "入侵者战机",
+    "file": "all_harier.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_IVF": {
+    "name": "多功能步兵战斗车",
+    "file": "all_IVF.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_mcv": {
+    "name": "盟军机动基地车",
+    "file": "all_mcv.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_mirtnk": {
+    "name": "幻影坦克",
+    "file": "all_mirtnk.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_nithwk": {
+    "name": "黑鹰直升机",
+    "file": "all_nithwk.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_pritnk": {
+    "name": "光棱坦克",
+    "file": "all_pritnk.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_pritwr": {
+    "name": "光棱塔",
+    "file": "all_pritwr.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_rkteer": {
+    "name": "火箭飞行兵",
+    "file": "all_rkteer.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_robcen": {
+    "name": "控制中心",
+    "file": "all_robcen.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_robtnk": {
+    "name": "遥控坦克",
+    "file": "all_robtnk.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_seal": {
+    "name": "海豹部队",
+    "file": "all_seal.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_sniper": {
+    "name": "狙击手",
+    "file": "all_sniper.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_spy": {
+    "name": "间谍",
+    "file": "all_spy.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_spysat": {
+    "name": "间谍卫星",
+    "file": "all_spysat.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_tanya": {
+    "name": "谭雅",
+    "file": "all_tanya.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_tnkdes": {
+    "name": "坦克杀手",
+    "file": "all_tnkdes.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_all_weathr": {
+    "name": "天气控制器",
+    "file": "all_weathr.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_else_bolt": {
+    "name": "闪电风暴",
+    "file": "else_bolt.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_else_chro": {
+    "name": "超时空传送",
+    "file": "else_chro.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "allied_else_ircr": {
+    "name": "铁幕",
+    "file": "else_ircr.png",
+    "side": "allied",
+    "sourceDir": "盟军"
+  },
+  "soviet_else_ircr": {
+    "name": "铁幕",
+    "file": "else_ircr.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_else_nuke": {
+    "name": "核弹攻击",
+    "file": "else_nuke.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_apotnk": {
+    "name": "天启坦克",
+    "file": "sov_apotnk.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_atkdog": {
+    "name": "警犬",
+    "file": "sov_atkdog.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_batbnk": {
+    "name": "战斗碉堡",
+    "file": "sov_batbnk.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_bigsqd": {
+    "name": "巨型乌贼",
+    "file": "sov_bigsqd.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_boris": {
+    "name": "鲍里斯",
+    "file": "sov_boris.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_chivan": {
+    "name": "超时空伊万",
+    "file": "sov_chivan.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_conscr": {
+    "name": "动员兵",
+    "file": "sov_conscr.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_cosmo": {
+    "name": "登月火箭员",
+    "file": "sov_cosmo.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_demtrk": {
+    "name": "自爆卡车",
+    "file": "sov_demtrk.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_desolt": {
+    "name": "辐射工兵",
+    "file": "sov_desolt.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_dread": {
+    "name": "无畏级战舰",
+    "file": "sov_dread.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_eng": {
+    "name": "工程师",
+    "file": "sov_eng.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_flkcan": {
+    "name": "防空炮",
+    "file": "sov_flkcan.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_flktrk": {
+    "name": "防空履带车",
+    "file": "sov_flktrk.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_flktrp": {
+    "name": "防空步兵",
+    "file": "sov_flktrp.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_indplt": {
+    "name": "工业工厂",
+    "file": "sov_indplt.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_irncur": {
+    "name": "铁幕装置",
+    "file": "sov_irncur.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_ivan": {
+    "name": "疯狂伊万",
+    "file": "sov_ivan.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_kirov": {
+    "name": "基洛夫空艇",
+    "file": "sov_kirov.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_nukesi": {
+    "name": "核弹发射井",
+    "file": "sov_nukesi.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_psysen": {
+    "name": "心灵探测器[红警2]",
+    "file": "sov_psysen.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_rhitnk": {
+    "name": "犀牛坦克",
+    "file": "sov_rhitnk.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_seascp": {
+    "name": "海蝎",
+    "file": "sov_seascp.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_sigchp": {
+    "name": "武装直升机",
+    "file": "sov_sigchp.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_spypln": {
+    "name": "侦察机",
+    "file": "sov_spypln.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_sub": {
+    "name": "台风潜艇",
+    "file": "sov_sub.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_tescol": {
+    "name": "磁暴线圈",
+    "file": "sov_tescol.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_testnk": {
+    "name": "磁能坦克",
+    "file": "sov_testnk.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_testrp": {
+    "name": "磁暴步兵",
+    "file": "sov_testrp.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_v3rock": {
+    "name": "V3火箭车",
+    "file": "sov_v3rock.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_wrminr": {
+    "name": "武装采矿车",
+    "file": "sov_wrminr.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "soviet_sov_yuri": {
+    "name": "超能力部队",
+    "file": "sov_yuri.png",
+    "side": "soviet",
+    "sourceDir": "苏军"
+  },
+  "yuri_yur_barks": {
+    "name": "尤里兵营",
+    "file": "yur_barks.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_batlab": {
+    "name": "尤里作战实验室",
+    "file": "yur_batlab.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_boom": {
+    "name": "雷鸣潜舰",
+    "file": "yur_boom.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_brute": {
+    "name": "狂兽人",
+    "file": "yur_brute.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_chaos": {
+    "name": "神经突击车",
+    "file": "yur_chaos.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_clnvat": {
+    "name": "复制中心",
+    "file": "yur_clnvat.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_disc": {
+    "name": "镭射幽浮",
+    "file": "yur_disc.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_domin": {
+    "name": "心灵控制器",
+    "file": "yur_domin.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_eng": {
+    "name": "工程师",
+    "file": "yur_eng.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_gatcan": {
+    "name": "盖特机炮",
+    "file": "yur_gatcan.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_gattnk": {
+    "name": "盖特机炮坦克",
+    "file": "yur_gattnk.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_genmut": {
+    "name": "基因突变器",
+    "file": "yur_genmut.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_grind": {
+    "name": "部队回收站",
+    "file": "yur_grind.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_init": {
+    "name": "尤里新兵",
+    "file": "yur_init.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_lshtnk": {
+    "name": "狂风坦克",
+    "file": "yur_lshtnk.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_magnet": {
+    "name": "磁电坦克",
+    "file": "yur_magnet.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_mcv": {
+    "name": "尤里基地车",
+    "file": "yur_mcv.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_mmind": {
+    "name": "精神控制车",
+    "file": "yur_mmind.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_power": {
+    "name": "生化反应炉",
+    "file": "yur_power.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_psyrad": {
+    "name": "心灵探测器[尤里]",
+    "file": "yur_psyrad.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_psytow": {
+    "name": "心灵控制塔",
+    "file": "yur_psytow.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_slvmin": {
+    "name": "奴隶矿场",
+    "file": "yur_slvmin.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_subpen": {
+    "name": "尤里船坞",
+    "file": "yur_subpen.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_tbunk": {
+    "name": "坦克碉堡",
+    "file": "yur_tbunk.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_trans": {
+    "name": "尤里运兵船",
+    "file": "yur_trans.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_virus": {
+    "name": "病毒狙击手",
+    "file": "yur_virus.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_wall": {
+    "name": "护城墙",
+    "file": "yur_wall.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_warfac": {
+    "name": "尤里战车厂",
+    "file": "yur_warfac.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_yprime": {
+    "name": "尤里X",
+    "file": "yur_yprime.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "yuri_yur_yurcln": {
+    "name": "尤里复制人",
+    "file": "yur_yurcln.png",
+    "side": "yuri",
+    "sourceDir": "尤里"
+  },
+  "other_z_chronorein": {
+    "name": "超时空援军（暂用占位）",
+    "file": "z_chronorein.png",
+    "side": "other",
+    "sourceDir": "其它"
+  }
+}

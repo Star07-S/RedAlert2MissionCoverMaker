@@ -1,0 +1,46 @@
+{
+  "name": "ra2-cover-maker-tauri",
+  "private": true,
+  "version": "0.2.0",
+  "description": "红色警戒2任务封面制作器（Tauri 迁移实验版）",
+  "author": "RA2 Cover Maker",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node scripts/tauri.mjs dev --target x86_64-pc-windows-gnu",
+    "dev:web": "vite",
+    "build": "npm run build:web",
+    "build:web": "tsc --noEmit -p tsconfig.web.json && vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.web.json && tsc --noEmit -p tsconfig.node.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "tauri": "node scripts/tauri.mjs",
+    "tauri:build": "node scripts/tauri.mjs build --target x86_64-pc-windows-gnu",
+    "tauri:build:dir": "node scripts/tauri.mjs build --target x86_64-pc-windows-gnu --no-bundle",
+    "assets": "node scripts/prepare-assets.mjs",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "2.9.0",
+    "@tauri-apps/plugin-opener": "2.7.3",
+    "fflate": "0.8.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}
