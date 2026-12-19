@@ -74,7 +74,7 @@ export function StylePickerModal({ kind, manifest, runtime, currentStyleId, onSe
       testId="style-picker-modal"
     >
       <p className="modal-lead">
-        点击样式即可加入。旧箭头素材的蓝底会自动去除；样式颜色与地图主题无关，加入后可在右侧属性面板单独调整。
+        点击样式即可加入。旧箭头/防御素材的蓝底会自动去除；样式颜色与地图主题无关，加入后可在右侧属性面板单独调整。
       </p>
       <div className="style-grid">
         {styles.map((style) => (

@@ -9,6 +9,7 @@ import {
   createCustomProject,
   makeArrow,
   makeBigBoxForSmall,
+  makeShield,
   makeSmallBoxAt,
   nextObjectId
 } from '../src/shared/project'
@@ -62,6 +63,17 @@ describe('.fmt 工程打包', () => {
 
   it('损坏的 .fmt 不会被当作工程读取', () => {
     expect(() => unpackFmt(new Uint8Array([1, 2, 3, 4]))).toThrow(/\.fmt/)
+  })
+
+  it('防御实例的独立颜色随 .fmt 保存', () => {
+    let project = createBuiltinProject(manifest, 'world')
+    const allocated = nextObjectId(project, 'shield')
+    project = allocated.project
+    const shield = { ...makeShield(manifest, allocated.id, 'generic', 100, 100), color: '#36d36b' }
+    project = { ...project, objects: [shield] }
+    const unpacked = unpackFmt(packFmt(project, {}))
+    const saved = unpacked.project.objects.find((object) => object.type === 'shield')
+    expect(saved).toMatchObject({ styleId: 'generic', color: '#36d36b' })
   })
 
   it('v2 工程保存大框独立框体与对象元数据，并能读取迁移 v1 大框', () => {

@@ -234,9 +234,9 @@ export function App(): React.JSX.Element {
 
   const addShieldAt = (styleId: string, point: Point): void => {
     const state = useEditorStore.getState()
-    if (!state.project) return
+    if (!state.project || !state.manifest) return
     const allocated = nextObjectId(state.project, 'shield')
-    const shield = makeShield(allocated.id, styleId, point.x, point.y)
+    const shield = makeShield(state.manifest, allocated.id, styleId, point.x, point.y)
     state.commit(() => ({ ...allocated.project, objects: [...allocated.project.objects, shield] }))
     state.setSelected(shield.id)
   }

@@ -127,10 +127,10 @@ export function removeBlueKeyPixels(data: Uint8ClampedArray): void {
 }
 
 /**
- * 箭头独立改色：把高饱和度的填充部分替换为目标颜色，并按原图亮度保留明暗；
+ * 标记（箭头/防御）独立改色：把高饱和度的填充部分替换为目标颜色，并按原图亮度保留明暗；
  * 黑色图标、白色描边和灰色细节保持原样。
  */
-export function applyArrowColorPixels(data: Uint8ClampedArray, sourceColor: string, targetHex: string): void {
+export function applyMarkerColorPixels(data: Uint8ClampedArray, sourceColor: string, targetHex: string): void {
   const source = hexToRgb(sourceColor)
   const target = hexToRgb(targetHex)
   const referenceMax = Math.max(source.r, source.g, source.b, 1)

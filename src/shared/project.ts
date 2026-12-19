@@ -16,7 +16,7 @@ import type {
   ThemeDef,
   UnitIconObject
 } from './types'
-import { makeResRef } from './types'
+import { DEFAULT_MARKER_COLOR, makeResRef } from './types'
 
 export const DEFAULT_OUTPUT_BASE_NAME = 'ls800a01'
 
@@ -180,14 +180,16 @@ export function makeArrow(manifest: AssetManifest, id: string, styleId: string, 
     y,
     rotation: 0,
     scale: 1,
-    color: style.color ?? '#f8f800',
+    color: style.color ?? DEFAULT_MARKER_COLOR,
     visible: true,
     locked: false,
     z: DEFAULT_OBJECT_Z.arrow
   }
 }
 
-export function makeShield(id: string, styleId: string, x: number, y: number): ShieldObject {
+export function makeShield(manifest: AssetManifest, id: string, styleId: string, x: number, y: number): ShieldObject {
+  const style = manifest.shields[styleId]
+  if (!style) throw new Error(`未知的防御样式 ${styleId}`)
   return {
     id,
     type: 'shield',
@@ -196,6 +198,7 @@ export function makeShield(id: string, styleId: string, x: number, y: number): S
     y,
     rotation: 0,
     scale: 1,
+    color: style.color ?? DEFAULT_MARKER_COLOR,
     visible: true,
     locked: false,
     z: DEFAULT_OBJECT_Z.shield

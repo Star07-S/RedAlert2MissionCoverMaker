@@ -1,7 +1,7 @@
 import type { AssetManifest, ChromaKey, UserImage } from '@shared/types'
 import {
   alphaBounds,
-  applyArrowColorPixels,
+  applyMarkerColorPixels,
   applyThemeTintPixels,
   removeBlueKeyPixels
 } from '@shared/color'
@@ -11,7 +11,7 @@ export interface ProcessOptions {
   /** 主题 ID；null/undefined 表示不换色。'none'（灰色主题）会去色。 */
   tint?: string | null
   trimAlpha?: boolean
-  arrowColor?: { source: string; target: string } | null
+  markerColor?: { source: string; target: string } | null
 }
 
 function cacheKey(ref: string, options: ProcessOptions): string {
@@ -20,15 +20,15 @@ function cacheKey(ref: string, options: ProcessOptions): string {
     options.key ?? 'none',
     options.tint ?? null,
     options.trimAlpha ?? false,
-    options.arrowColor?.source ?? null,
-    options.arrowColor?.target ?? null
+    options.markerColor?.source ?? null,
+    options.markerColor?.target ?? null
   ])
 }
 
 /**
  * 图片运行时：
  *  - 通过 preload API 把素材文件读成 data URL；
- *  - 将素材绘制到 canvas 后按需执行去蓝底、主题换色、箭头改色、按 alpha 裁剪；
+ *  - 将素材绘制到 canvas 后按需执行去蓝底、主题换色、标记改色、按 alpha 裁剪；
  *  - 原始解码结果与处理结果都缓存，供画布快速同步绘制。
  */
 export class ImageRuntime {
@@ -118,7 +118,7 @@ export class ImageRuntime {
       const needsPixels =
         (options.key && options.key !== 'none') ||
         options.tint !== null && options.tint !== undefined ||
-        Boolean(options.arrowColor) ||
+        Boolean(options.markerColor) ||
         Boolean(options.trimAlpha)
 
       if (needsPixels) {
@@ -129,8 +129,8 @@ export class ImageRuntime {
           const theme = this.manifest.themes[options.tint] ?? this.manifest.themes[this.manifest.config.defaultTheme]
           if (theme) applyThemeTintPixels(data, theme)
         }
-        if (options.arrowColor) {
-          applyArrowColorPixels(data, options.arrowColor.source, options.arrowColor.target)
+        if (options.markerColor) {
+          applyMarkerColorPixels(data, options.markerColor.source, options.markerColor.target)
         }
         ctx.putImageData(imageData, 0, 0)
 

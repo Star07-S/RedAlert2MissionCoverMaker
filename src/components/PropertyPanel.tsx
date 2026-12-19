@@ -12,7 +12,7 @@ import type {
   SmallBoxObject,
   UnitIconObject
 } from '@shared/types'
-import { OBJECT_TYPE_LABEL, makeResRef, FIXED_LABEL } from '@shared/types'
+import { DEFAULT_MARKER_COLOR, OBJECT_TYPE_LABEL, makeResRef, FIXED_LABEL } from '@shared/types'
 import { getDeleteTargets } from '@shared/clipboard'
 import { clamp, normalizeAngle } from '@shared/geometry'
 import { computeCustomBaseView, getTheme, isObjectLocked, isObjectVisible, objectZ } from '@shared/project'
@@ -274,6 +274,8 @@ export function PropertyPanel({
   } else if (object.type === 'shield') {
     const shield: ShieldObject = object
     const style = manifest.shields[shield.styleId]
+    const defaultColor = style?.color ?? DEFAULT_MARKER_COLOR
+    const color = shield.color ?? defaultColor
     body = (
       <>
         <div className="prop-section">
@@ -284,7 +286,28 @@ export function PropertyPanel({
               更换样式…
             </button>
           </div>
-          <div className="prop-hint">防御保留自身样式颜色，不随地图主题换色。</div>
+          <div className="prop-line">
+            <span>颜色</span>
+            <input
+              type="color"
+              className="color-input"
+              value={color}
+              onChange={(event) => patchObject({ color: event.target.value })}
+              aria-label="防御颜色"
+              data-testid="prop-shield-color"
+            />
+            <code>{color.toUpperCase()}</code>
+            <button
+              type="button"
+              className="toolbar-button small"
+              disabled={color.toLowerCase() === defaultColor.toLowerCase()}
+              onClick={() => patchObject({ color: defaultColor })}
+              data-testid="shield-reset-color"
+            >
+              恢复默认
+            </button>
+          </div>
+          <div className="prop-hint">防御的颜色由自身属性决定，与地图主题无关；修改颜色会替换填充色并保留明暗、白色描边和图标细节。</div>
         </div>
         <div className="prop-section">
           <h3>位置与变换</h3>

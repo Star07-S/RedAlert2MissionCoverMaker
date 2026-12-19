@@ -50,11 +50,15 @@ export interface LayerDef {
   trimAlpha: boolean
 }
 
+/** 标记（箭头/防御）在缺少默认色或旧工程缺少实例颜色时的回退颜色。 */
+export const DEFAULT_MARKER_COLOR = '#f8f800'
+
 export interface MarkerStyleDef {
   id: string
   name: string
   file: string
   key: ChromaKey
+  /** 样式默认颜色；箭头必填，防御缺省时回退到 DEFAULT_MARKER_COLOR */
   color?: string
   trimAlpha: boolean
 }
@@ -170,6 +174,8 @@ export interface ShieldObject extends ObjectBase {
   y: number
   rotation: number
   scale: number
+  /** 每块防御独立的填充色；旧工程缺省时回退到样式默认色 */
+  color?: string
 }
 
 /** 自定义图片：x/y 为中心点 */

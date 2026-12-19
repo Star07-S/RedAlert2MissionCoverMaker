@@ -134,11 +134,12 @@ export function AssetManagerModal({ manifest, assetInfo, onReload, onClose }: As
               </tbody>
             </table>
             <table className="asset-table">
-              <thead><tr><th>防御</th><th>文件</th><th>备注</th></tr></thead>
+              <thead><tr><th>防御</th><th>文件</th><th>默认色</th></tr></thead>
               <tbody>
                 {Object.values(manifest.shields).map((item) => (
                   <tr key={item.id}>
-                    <td>{item.name}</td><td><code>{item.file}</code></td><td>{item.key === 'blue' ? '蓝底去色' : '透明底'}</td>
+                    <td>{item.name}</td><td><code>{item.file}</code></td>
+                    <td>{item.color ? <><span className="color-dot" style={{ background: item.color }} />{item.color}</> : '—'}</td>
                   </tr>
                 ))}
               </tbody>

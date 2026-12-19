@@ -562,8 +562,34 @@ try {
   assert.equal(await activeRowName(), '箭头 1', '显示权重较低的对象不应盖住更高权重的对象')
   await page.screenshot({ path: path.join(artifacts, '18-z-priority-flipped.png') })
 
+  // 16. 防御颜色：与箭头一致，使用样式默认色、可单独改色、不受主题影响并可恢复默认
+  await page.click('[data-testid="new-project-button"]')
+  await page.waitForSelector('[data-testid="new-project-modal"]')
+  await page.click('[data-testid="new-world-button"]')
+  await page.waitForSelector('[data-testid="base-canvas"]')
+  await wait(450)
+  await openMenu(620, 250)
+  await page.click('[data-testid="ctx-add-shield"]')
+  await page.waitForSelector('[data-testid="style-picker-modal"]')
+  await page.click('[data-testid="style-option-generic"]')
+  await wait(350)
+  assert.equal(await rows('shield'), 1)
+  assert.equal(await field('prop-shield-color').inputValue(), '#30b0fc', '新建防御应使用样式默认色')
+  await field('prop-shield-color').fill('#ff6a1a')
+  await wait(250)
+  assert.equal(await field('prop-shield-color').inputValue(), '#ff6a1a')
+
+  await applyTheme('allied')
+  await page.click('[data-testid="object-row-shield-1"]')
+  assert.equal(await field('prop-shield-color').inputValue(), '#ff6a1a', '主题切换不应改变防御颜色')
+  await page.screenshot({ path: path.join(artifacts, '19-shield-color.png') })
+  await page.click('[data-testid="shield-reset-color"]')
+  await wait(200)
+  assert.equal(await field('prop-shield-color').inputValue(), '#30b0fc', '恢复默认应回到样式默认色')
+  assert.equal(await page.locator('[data-testid="shield-reset-color"]').isDisabled(), true)
+
   assert.equal(pageErrors.length, 0, `页面不应抛出未处理错误：${pageErrors.map((error) => error.message).join('; ')}`)
-  console.log('E2E 通过：新建、主题、箭头、镜头、预览、.fmt、导出、素材管理、自定义底图、对象菜单/重命名/显隐/锁定、剪贴板与显示权重')
+  console.log('E2E 通过：新建、主题、箭头、防御颜色、镜头、预览、.fmt、导出、素材管理、自定义底图、对象菜单/重命名/显隐/锁定、剪贴板与显示权重')
 } catch (error) {
   try {
     if (page) await page.screenshot({ path: path.join(artifacts, 'e2e-failure.png') })

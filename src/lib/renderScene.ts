@@ -419,7 +419,7 @@ export async function renderComposite(
       target.restore()
     } else if (object.type === 'shield') {
       const style = getShieldStyle(manifest, object.styleId)
-      const image = await runtime.getProcessed(makeResRef(style.file), shieldProcessOptions(style))
+      const image = await runtime.getProcessed(makeResRef(style.file), shieldProcessOptions(style, object.color))
       target.save()
       target.translate(object.x, object.y)
       target.rotate((object.rotation * Math.PI) / 180)

@@ -1,3 +1,4 @@
+import { DEFAULT_MARKER_COLOR } from './types'
 import type {
   AssetConfig,
   AssetManifest,
@@ -35,7 +36,7 @@ const FIELD_RULES: Record<GroupSection, Set<string>> = {
   themes: new Set(['name', 'order', 'background', 'accent', 'mode', 'emblem', 'trim']),
   layers: new Set(['name', 'file', 'key', 'tint', 'mode', 'crop', 'trim']),
   arrows: new Set(['name', 'file', 'key', 'color', 'trim']),
-  shields: new Set(['name', 'file', 'key', 'trim']),
+  shields: new Set(['name', 'file', 'key', 'color', 'trim']),
   units: new Set(['name', 'file', 'side']),
   previewPlaceholders: new Set(['name', 'file', 'side'])
 }
@@ -378,7 +379,11 @@ function parseAssetsIni(text: string): AssetManifest {
       validateRelativeFile(file, `${who}.file`, fields.file.line)
       const colorEntry = fields.color
       if (requireColor && !colorEntry) fail(`${who}.color 缺失`, line)
-      const color = colorEntry ? parseColor(colorEntry.value, `${who}.color`, colorEntry.line) : undefined
+      const color = colorEntry
+        ? parseColor(colorEntry.value, `${who}.color`, colorEntry.line)
+        : requireColor
+          ? undefined
+          : DEFAULT_MARKER_COLOR
       result[id] = {
         id,
         name,

@@ -104,7 +104,7 @@ arrows.push({ id: 'airStrike', name: '空中打击', file: 'markers/arrow_air_st
 // 防御盾牌样式
 const shields = []
 await copyAsset('通用防御.png', 'markers/shield_generic.png')
-shields.push({ id: 'generic', name: '通用防御', file: 'markers/shield_generic.png', key: 'none', trim: 'alpha' })
+shields.push({ id: 'generic', name: '通用防御', file: 'markers/shield_generic.png', key: 'none', color: '#30b0fc', trim: 'alpha' })
 const rawShields = [
   { id: 'shield1', file: 'com_target_shield1.png', dest: 'markers/shield_1.png', name: '海军' },
   { id: 'shield2', file: 'com_target_shield2.PNG', dest: 'markers/shield_2.png', name: '防御' },
@@ -114,7 +114,7 @@ const rawShields = [
 ]
 for (const item of rawShields) {
   await copyAsset(`盾牌/${item.file}`, item.dest)
-  shields.push({ ...item, file: item.dest, key: 'blue', trim: 'none' })
+  shields.push({ ...item, file: item.dest, key: 'blue', color: '#f8f800', trim: 'none' })
 }
 
 // 单位图标（76×60）与预览占位图
@@ -268,10 +268,10 @@ for (const item of arrows) {
 }
 
 section('shields')
-comment('防御盾牌样式。盾牌当前保持样式自身颜色，不随地图主题换色。')
+comment('防御盾牌样式与默认颜色。color 是“恢复默认”的颜色，也是新防御的初始颜色；每块防御可单独改色，不随地图主题变化。')
 lines.push('')
 for (const item of shields) {
-  entry(item.id, { name: item.name, file: item.file, key: item.key, trim: item.trim })
+  entry(item.id, { name: item.name, file: item.file, key: item.key, color: item.color, trim: item.trim })
 }
 
 section('units')

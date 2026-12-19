@@ -28,7 +28,7 @@ export function ThemeModal({ manifest, currentThemeId, onClose, onApply }: Theme
   return (
     <Modal title="编辑主题" onClose={onClose} width={640} testId="theme-modal">
       <p className="modal-lead">
-        主题会改变地图与主题层（底图、装饰、框线等）的主色；<strong>箭头与防御保留各自样式的颜色</strong>，不会跟主题换色。
+        主题会改变地图与主题层（底图、装饰、框线等）的主色；<strong>箭头与防御使用各自颜色，可在属性面板中单独调整，不随主题换色</strong>。
       </p>
 
       <div className="theme-grid" role="radiogroup" aria-label="主题">

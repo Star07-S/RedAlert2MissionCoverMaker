@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   alphaBounds,
-  applyArrowColorPixels,
+  applyMarkerColorPixels,
   applyThemeTintPixels,
   hexToRgb,
   hslToRgb,
@@ -37,9 +37,9 @@ describe('颜色工具', () => {
     expect([data[12], data[13], data[14], data[15]]).toEqual([248, 248, 0, 255])
   })
 
-  it('箭头改色替换高饱和填充，保留黑色图标与白色描边', () => {
+  it('标记改色替换高饱和填充，保留黑色图标与白色描边', () => {
     const data = pixels([248, 248, 0, 255], [0, 0, 0, 255], [255, 255, 255, 255], [120, 120, 120, 255])
-    applyArrowColorPixels(data, '#f8f800', '#36d36b')
+    applyMarkerColorPixels(data, '#f8f800', '#36d36b')
     expect([data[0], data[1], data[2], data[3]]).toEqual([54, 211, 107, 255])
     expect([data[4], data[5], data[6], data[7]]).toEqual([0, 0, 0, 255])
     expect([data[8], data[9], data[10], data[11]]).toEqual([255, 255, 255, 255])

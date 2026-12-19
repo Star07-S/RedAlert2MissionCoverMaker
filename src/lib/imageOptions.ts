@@ -114,21 +114,25 @@ export function imageFileToRef(file: string): string {
   return makeResRef(file)
 }
 
-export function arrowProcessOptions(style: MarkerStyleDef, color?: string | null): ProcessOptions {
-  let arrowColor: ProcessOptions['arrowColor'] = null
+function markerProcessOptions(style: MarkerStyleDef, color?: string | null): ProcessOptions {
+  let markerColor: ProcessOptions['markerColor'] = null
   if (color && style.color && color.toLowerCase() !== style.color.toLowerCase()) {
-    arrowColor = { source: style.color, target: color }
+    markerColor = { source: style.color, target: color }
   }
   return {
     key: style.key,
     tint: null,
     trimAlpha: style.trimAlpha,
-    arrowColor
+    markerColor
   }
 }
 
-export function shieldProcessOptions(style: MarkerStyleDef): ProcessOptions {
-  return { key: style.key, tint: null, trimAlpha: style.trimAlpha }
+export function arrowProcessOptions(style: MarkerStyleDef, color?: string | null): ProcessOptions {
+  return markerProcessOptions(style, color)
+}
+
+export function shieldProcessOptions(style: MarkerStyleDef, color?: string | null): ProcessOptions {
+  return markerProcessOptions(style, color)
 }
 
 /** 解析 res:xxx 文件路径；用于缩略图等只需要文件名的场景。 */

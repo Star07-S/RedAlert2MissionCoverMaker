@@ -12,6 +12,7 @@ import {
   isObjectVisible,
   makeArrow,
   makeBigBoxForSmall,
+  makeShield,
   makeSmallBoxAt,
   normalizeProject,
   objectZ,
@@ -91,6 +92,12 @@ describe('工程默认值与主题', () => {
     expect(suggestedOutputBaseName('allied', 1)).toBe('ls800a01')
     expect(suggestedOutputBaseName('soviet', 12)).toBe('ls800s12')
     expect(suggestedOutputBaseName('yuri', 2)).toBe('ls800y02')
+  })
+
+  it('新建防御对象继承样式默认颜色', () => {
+    const shield = makeShield(manifest, 'shield-1', 'shield1', 10, 20)
+    expect(shield).toMatchObject({ type: 'shield', styleId: 'shield1', color: '#f8f800', visible: true, locked: false })
+    expect(makeShield(manifest, 'shield-2', 'generic', 0, 0).color).toBe('#30b0fc')
   })
 
   it('校验输出基名', () => {

@@ -45,6 +45,8 @@ describe('assets.ini 解析', () => {
     expect(manifest.arrows.generic.color).toBe('#0888d8')
     expect(manifest.arrows.arrow11.color).toBe('#f8f800')
     expect(manifest.arrows.arrow11.key).toBe('blue')
+    expect(manifest.shields.generic.color).toBe('#30b0fc')
+    expect(manifest.shields.shield1.color).toBe('#f8f800')
     expect(manifest.units[manifest.config.unitPlaceholder]).toBeDefined()
     expect(manifest.previewPlaceholders[manifest.config.previewPlaceholderAllied]).toBeDefined()
   })
@@ -61,6 +63,14 @@ describe('assets.ini 解析', () => {
     for (const item of Object.values(manifest.previewPlaceholders)) files.add(item.file)
     const missing = [...files].filter((file) => !existsSync(path.join(libraryDir, file)))
     expect(missing).toEqual([])
+  })
+
+  it('防御样式缺少 color 时回退到默认色，箭头仍必须配置 color', () => {
+    const base = readFileSync(iniPath, 'utf8')
+    const noShieldColor = base.replace(/^shield1\.color=.*$/m, '')
+    expect(parseAssetsIni(noShieldColor).shields.shield1.color).toBe('#f8f800')
+    const noArrowColor = base.replace(/^arrow11\.color=.*$/m, '')
+    expect(() => parseAssetsIni(noArrowColor)).toThrow(/color/)
   })
 
   it('遇到未知节会给出带行号的错误', () => {
